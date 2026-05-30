@@ -22,8 +22,8 @@
 노드 타입 3종:
 
 - **`LegalRequirement`** (159) — 법정요건. `properties`에 `dimension`(작업조건·문서제출·선행요건·인적배치·설계적절성·도급책임·유지관리), `regime`(근거 조항), `applies_to_facility_class`(전체/건축물/토목시설), `topic` 등.
-- **`Law`** (39) — 소관 법. `id`는 법명 md5(`law_<hash>`)로 결정적. 같은 복합 regime은 atomic 법마다 1노드.
-- **`FacilityClass`** (2) — 적용 시설 게이트(`건축물`·`토목시설`).
+- **`Law`** (39) — 소관 법. `id`는 **안정 식별자 `law:<약칭>`** (예: `law:시설물안전법`, `law:건진법`, `law:KS_F_4009`). 법명→약칭 매핑이 단일 출처라 같은 법은 항상 같은 id로 수렴한다(어느 pack에서 참조하든 흩어지지 않음). 같은 복합 regime은 atomic 법마다 1노드.
+- **`FacilityClass`** (2) — 적용 시설 게이트. id `facility_class:건축물`·`facility_class:토목시설`.
 
 ### 엣지 — `graph/edges.jsonl`
 

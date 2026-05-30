@@ -157,3 +157,44 @@
 {"id": "illegal_subcontracting__cibl", "title": "불법 재하도급 (하수급인의 재하도급 원칙 금지)", "text": "불법 재하도급 (하수급인의 재하도급 원칙 금지)\n규정: 건설산업기본법 (법령)\n기준: 하수급인은 하도급받은 건설공사를 다른 사람에게 다시 하도급할 수 없다. 예외는 종합→전문(발주자 서면승낙) 또는 전문 일부(수급인 서면승낙+국토부령 요건)에 한정. 위반 시 3년 이하 징역 또는 3천만원 이하 벌금.\n검증출처: 건설산업기본법 §29③·§96제4호 (CaseNote·법제처 교차검증 2026-05). 재취득 가능 — 캐시 대신 인용\n감사의의: 불법 다단계 재하도급은 공사비 삭감(학동 3.3㎡당 28만→4만원)→안전 저하의 구조적 원인. 건산법§29③ 위반, §96 처벌.", "source_type": "법령", "regime": "건설산업기본법", "dimension": "도급책임"}
 {"id": "serious_accident_corporate_duty__sapa", "title": "중대재해 경영책임자 안전보건확보의무", "text": "중대재해 경영책임자 안전보건확보의무\n규정: 중대재해처벌법 (법령)\n기준: 경영책임자등(사업 대표)은 안전보건관리체계 구축·이행 등 확보의무. 사망 중대재해 시 1년 이상 징역 또는 10억원 이하 벌금. 시행 2022-01-27(50인↑/50억↑), 중대시민재해는 규모무관 2022-01-27.\n검증출처: 중대재해처벌법 §4·§9·§2(정의)·부칙(시행 2022-01-27) (CaseNote·KOSHA 교차검증 2026-05). 재취득 가능 — 캐시 대신 인용\n감사의의: 경영책임자 안전보건체계 부재가 중대재해의 조직적 원인. 단 시행일 소급 불가 — 학동(2021.6.9)·화정(2022.1.11) 모두 시행 전이라 미적용.", "source_type": "법령", "regime": "중대재해처벌법", "dimension": "도급책임"}
 {"id": "repair_after_inspection__siteul", "title": "점검·진단 결과 보수·보강 이행 의무 (관리주체)", "text": "점검·진단 결과 보수·보강 이행 의무 (관리주체)\n규정: 시설물안전법 (법령)\n기준: 관리주체는 점검·진단 결과 조치명령/중대결함 통보를 받으면 보수·보강에 착수(사고당시 2년 이내)하고 착수 후 3년 이내 완료해야 한다. 미이행 시 2년 이하 징역 또는 2천만원 이하 벌금(§65①).\n검증출처: 시특법 §24·시행령§19 (CaseNote·법제처·국토안전관리원 교차검증 2026-05, law.go.kr 503 최종대조 pending)\n감사의의: 정자교: 2021 정밀점검 C·전면재포장 권고→사고까지 미착수. 권고~사고 약19개월<2년이라 시특법 형식상 적법이나, 2년 착수허용 기한 자체가 사고를 못 막은 제도 공백(사고 후 1년 단축). 형사책임은 업무상 과실치사로 시특법 최저기준 초과 주의의무를 물음.", "source_type": "법령", "regime": "시설물안전법", "dimension": "유지관리"}
+{"id": "facility_class:건축물", "title": "건축물", "text": "건축물\n토지정착 + 지붕 + (기둥 또는 벽) 충족 (건축법 §2①2)\n근거: 건축법 제2조제1항제2호\nid: facility_class:건축물\n요건이 gated_by로 적용되는 시설 클래스.", "source_type": "facility_class_node"}
+{"id": "facility_class:토목시설", "title": "토목시설", "text": "토목시설\n지붕+기둥/벽 불충족 — 교량·터널·도로·댐·옹벽 등 공작물\n근거: 건축법 §2 미해당 → 개별 시설법\nid: facility_class:토목시설\n요건이 gated_by로 적용되는 시설 클래스.", "source_type": "facility_class_node"}
+{"id": "law:대기환경보전법", "title": "대기환경보전법", "text": "대기환경보전법\n유형: 근거 법령·표준\nid: law:대기환경보전법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:환경영향평가법", "title": "환경영향평가법", "text": "환경영향평가법\n유형: 근거 법령·표준\nid: law:환경영향평가법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:시설물안전법", "title": "시설물안전법", "text": "시설물안전법\n유형: 근거 법령·표준\nid: law:시설물안전법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:산안법", "title": "산업안전보건법", "text": "산업안전보건법\n유형: 근거 법령·표준\nid: law:산안법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:건진법", "title": "건설기술진흥법", "text": "건설기술진흥법\n유형: 근거 법령·표준\nid: law:건진법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:중처법", "title": "중대재해처벌법", "text": "중대재해처벌법\n유형: 근거 법령·표준\nid: law:중처법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:건폐법", "title": "건설폐기물재활용법", "text": "건설폐기물재활용법\n유형: 근거 법령·표준\nid: law:건폐법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_F_2560", "title": "KS F 2560", "text": "KS F 2560\n유형: 근거 법령·표준\nid: law:KS_F_2560\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_F_2526", "title": "KS F 2526", "text": "KS F 2526\n유형: 근거 법령·표준\nid: law:KS_F_2526\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KCS표준시방서", "title": "KCS 표준시방서", "text": "KCS 표준시방서\n유형: 근거 법령·표준\nid: law:KCS표준시방서\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_L_5201", "title": "KS L 5201", "text": "KS L 5201\n유형: 근거 법령·표준\nid: law:KS_L_5201\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_F_4009", "title": "KS F 4009", "text": "KS F 4009\n유형: 근거 법령·표준\nid: law:KS_F_4009\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:산안규칙", "title": "산업안전보건기준에 관한 규칙", "text": "산업안전보건기준에 관한 규칙\n유형: 근거 법령·표준\nid: law:산안규칙\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:소음진동관리법", "title": "소음진동관리법", "text": "소음진동관리법\n유형: 근거 법령·표준\nid: law:소음진동관리법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:건설사업관리지침", "title": "건설사업관리 업무수행지침", "text": "건설사업관리 업무수행지침\n유형: 근거 법령·표준\nid: law:건설사업관리지침\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KDS", "title": "KDS 설계기준", "text": "KDS 설계기준\n유형: 근거 법령·표준\nid: law:KDS\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KOSHA가이드", "title": "KOSHA Guide", "text": "KOSHA Guide\n유형: 근거 법령·표준\nid: law:KOSHA가이드\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_L_5405", "title": "KS L 5405", "text": "KS L 5405\n유형: 근거 법령·표준\nid: law:KS_L_5405\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_F_2444", "title": "KS F 2444", "text": "KS F 2444\n유형: 근거 법령·표준\nid: law:KS_F_2444\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:산안법_안전보건규칙", "title": "산업안전보건법(안전보건규칙)", "text": "산업안전보건법(안전보건규칙)\n유형: 근거 법령·표준\nid: law:산안법_안전보건규칙\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_F_2591", "title": "KS F 2591", "text": "KS F 2591\n유형: 근거 법령·표준\nid: law:KS_F_2591\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_F_2445", "title": "KS F 2445", "text": "KS F 2445\n유형: 근거 법령·표준\nid: law:KS_F_2445\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_F_4602", "title": "KS F 4602", "text": "KS F 4602\n유형: 근거 법령·표준\nid: law:KS_F_4602\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_D_3504", "title": "KS D 3504", "text": "KS D 3504\n유형: 근거 법령·표준\nid: law:KS_D_3504\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_F_2563", "title": "KS F 2563", "text": "KS F 2563\n유형: 근거 법령·표준\nid: law:KS_F_2563\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_D_3503", "title": "KS D 3503", "text": "KS D 3503\n유형: 근거 법령·표준\nid: law:KS_D_3503\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:근로기준법", "title": "근로기준법", "text": "근로기준법\n유형: 근거 법령·표준\nid: law:근로기준법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:건축법", "title": "건축법", "text": "건축법\n유형: 근거 법령·표준\nid: law:건축법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:국토계획법", "title": "국토계획법", "text": "국토계획법\n유형: 근거 법령·표준\nid: law:국토계획법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:건설사업관리감리지침", "title": "건설사업관리(감리) 업무수행지침", "text": "건설사업관리(감리) 업무수행지침\n유형: 근거 법령·표준\nid: law:건설사업관리감리지침\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:사업관리방식지침", "title": "사업관리방식 업무수행지침", "text": "사업관리방식 업무수행지침\n유형: 근거 법령·표준\nid: law:사업관리방식지침\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KCS", "title": "KCS", "text": "KCS\n유형: 근거 법령·표준\nid: law:KCS\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:건산법", "title": "건설산업기본법", "text": "건설산업기본법\n유형: 근거 법령·표준\nid: law:건산법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:소방시설법", "title": "소방시설법", "text": "소방시설법\n유형: 근거 법령·표준\nid: law:소방시설법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:건축물관리법", "title": "건축물관리법", "text": "건축물관리법\n유형: 근거 법령·표준\nid: law:건축물관리법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:승강기안전관리법", "title": "승강기안전관리법", "text": "승강기안전관리법\n유형: 근거 법령·표준\nid: law:승강기안전관리법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:KS_L_9016", "title": "KS L 9016", "text": "KS L 9016\n유형: 근거 법령·표준\nid: law:KS_L_9016\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:에너지절약설계기준", "title": "건축물 에너지절약설계기준", "text": "건축물 에너지절약설계기준\n유형: 근거 법령·표준\nid: law:에너지절약설계기준\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}
+{"id": "law:도로법", "title": "도로법", "text": "도로법\n유형: 근거 법령·표준\nid: law:도로법\n토목·콘크리트 책임추적 온톨로지에서 요건들이 governed_by로 참조하는 소관 규범.", "source_type": "law_node"}

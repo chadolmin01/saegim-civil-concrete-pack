@@ -3,11 +3,11 @@
  "id": "saegim_civil_concrete",
  "title": "토목·콘크리트 시공 책임추적 온톨로지",
  "version": "0.1.0",
- "description": "법정 기준(KCS·KS·KDS·법령) 결정적 합부판정 + 사건층(반입검수·공시체) 책임추적 typed graph. 기준층 159 요건 / 사건층 데모 + 코퍼스 RAG.",
+ "description": "토목·콘크리트 시공 법정 기준 책임추적 온톨로지. 요건(LegalRequirement) → 근거 법(governed_by)·시설 게이트(gated_by) typed graph + 요건별 검증 진술(RAG). 법·시설 노드는 안정 id(law:·facility_class:)로 정규화.",
  "counts": {
   "nodes": 200,
   "edges": 466,
-  "documents": 159,
-  "chunks": 159
+  "documents": 200,
+  "chunks": 200
  }
 }
