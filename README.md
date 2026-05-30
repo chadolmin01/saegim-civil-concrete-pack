@@ -32,6 +32,17 @@ cloud/chunks.jsonl       159 — 문서 청크
 - **ZIP 업로드**: 이 repo를 zip으로 묶어 OpenCRAB Data ZIP ingest에 업로드(`manifest.json`이 있으면 Cloud Pack으로 인식).
 - **GitHub ingest**: 이 repo를 OpenCRAB에 직접 연결.
 
+## 사용 형태
+
+이 팩은 typed knowledge graph(요건·법·시설클래스 + `governed_by`/`gated_by`)와 검색 가능한
+요건 진술(`cloud/`)로 구성된다.
+
+- OpenCRAB에 적재되면 **그래프 증강 검색(GraphRAG)** 의 기반이 된다 — 그래프 구조로 요건·근거
+  법·시설 게이트를 탐색하고, 요건 진술을 검색한다.
+- 동시에 측정값↔기준 **결정적 합부판정의 typed 기준층**으로 쓰인다(판정 계산은 별도 엔진 레이어).
+- 일반 GraphRAG와 달리, 노드/엣지는 프로즈에서 자동 추출한 것이 아니라 **법정 기준을 조항(§)에
+  추적해 검증**한 것이다. 따라서 검색 결과를 출처까지 변호할 수 있다.
+
 ## 수정·확장
 
 - **[SCHEMA.md](SCHEMA.md)** — 노드/엣지/문서 필드 의미 + 요건 추가 방법 + 지켜야 할 규율(근거 추적·검증된 수치·id 유일).
@@ -51,4 +62,9 @@ cloud/chunks.jsonl       159 — 문서 청크
 
 ## 라이선스
 
-미정 — 사용 전 문의.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — 출처를 표시하면 상업적 사용·변형을
+포함해 자유롭게 사용할 수 있다. 전문은 [LICENSE](LICENSE) 참조.
+
+---
+
+*Maintained by the saegim project.*
