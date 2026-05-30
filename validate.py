@@ -45,14 +45,18 @@ def main():
     if manifest.get("format") != "opencrab-cloud-pack-v1":
         err(f"manifest.format != opencrab-cloud-pack-v1 (현재: {manifest.get('format')!r})")
 
-    # 2) 파일 크기 / 엔트리 수
+    # 2) 파일 크기 / 엔트리 수 (숨김경로는 ingest가 제외 — 동일 적용)
+    HIDDEN = ("__MACOSX/", ".git/", ".DS_Store", ".ipynb_checkpoints/")
     entries = 0
-    for dp, _, fns in os.walk(ROOT):
+    for dp, dns, fns in os.walk(ROOT):
+        dns[:] = [d for d in dns if d not in (".git", "__MACOSX", ".ipynb_checkpoints")]
         for fn in fns:
-            p = os.path.join(dp, fn)
+            rel = os.path.relpath(os.path.join(dp, fn), ROOT).replace("\\", "/")
+            if any(h.rstrip("/") in rel.split("/") or rel.endswith(h) for h in HIDDEN):
+                continue
             entries += 1
-            if os.path.getsize(p) >= 5 * 1024 * 1024:
-                err(f"{os.path.relpath(p, ROOT)} ≥ 5MB")
+            if os.path.getsize(os.path.join(dp, fn)) >= 5 * 1024 * 1024:
+                err(f"{rel} ≥ 5MB")
     if entries > 500:
         err(f"엔트리 {entries} > 500")
 
