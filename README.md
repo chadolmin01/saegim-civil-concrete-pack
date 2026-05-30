@@ -32,6 +32,11 @@ cloud/chunks.jsonl       159 — 문서 청크
 - **ZIP 업로드**: 이 repo를 zip으로 묶어 OpenCRAB Data ZIP ingest에 업로드(`manifest.json`이 있으면 Cloud Pack으로 인식).
 - **GitHub ingest**: 이 repo를 OpenCRAB에 직접 연결.
 
+## 수정·확장
+
+- **[SCHEMA.md](SCHEMA.md)** — 노드/엣지/문서 필드 의미 + 요건 추가 방법 + 지켜야 할 규율(근거 추적·검증된 수치·id 유일).
+- 수정 후 반드시 `python validate.py` — 스펙 위반(id 누락·잘못된 JSONL·끊긴 청크 등)을 ingest 전에 잡는다.
+
 ## 설계 원칙
 
 - **결정적 판정만 온톨로지로** — 임계값·게이트·시점 유효성처럼 계산으로 결정되는 것. 해석 여지가 있는
