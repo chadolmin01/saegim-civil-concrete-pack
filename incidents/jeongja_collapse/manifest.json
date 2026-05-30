@@ -1,0 +1,13 @@
+{
+ "format": "opencrab-cloud-pack-v1",
+ "id": "saegim_jeongja_incident",
+ "title": "정자교 붕괴 책임추적 사건그래프",
+ "version": "0.1.0",
+ "description": "분당 정자교 보행로 붕괴(2023) 유지단계 책임추적 인스턴스 그래프. 점검 C등급 권고 → 보수 미이행 + 점검책임기술자 시점공백 → 관리주체 직접귀속. 기준층 룰 노드(repair_after_inspection·facility_inspection_engineer) 참조.",
+ "counts": {
+  "nodes": 10,
+  "edges": 9,
+  "documents": 10,
+  "chunks": 10
+ }
+}

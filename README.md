@@ -48,6 +48,13 @@ cloud/chunks.jsonl       159 — 문서 청크
 - **[SCHEMA.md](SCHEMA.md)** — 노드/엣지/문서 필드 의미 + 요건 추가 방법 + 지켜야 할 규율(근거 추적·검증된 수치·id 유일).
 - 수정 후 반드시 `python validate.py` — 스펙 위반(id 누락·잘못된 JSONL·끊긴 청크 등)을 ingest 전에 잡는다.
 
+## 사건 그래프 예시 (incident demo)
+
+[`incidents/jeongja_collapse/`](incidents/jeongja_collapse/) — 분당 정자교 보행로 붕괴(2023, 공개 사고조사위·판결 기록)를
+이 온톨로지로 추적한 **인스턴스 그래프**. 점검 C등급 권고 → 보수 미이행 + 점검책임기술자 *시점 공백* →
+관리주체 직접귀속(`responsible_for`). 기준층 룰 노드(`repair_after_inspection`·`facility_inspection_engineer`)를 참조한다.
+별도 Cloud Pack(자체 `manifest.json`)이라 그 폴더만 zip으로 묶어 업로드하면 책임추적 체인을 그래프로 볼 수 있다.
+
 ## 설계 원칙
 
 - **결정적 판정만 온톨로지로** — 임계값·게이트·시점 유효성처럼 계산으로 결정되는 것. 해석 여지가 있는

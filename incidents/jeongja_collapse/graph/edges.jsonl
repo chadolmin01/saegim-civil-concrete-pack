@@ -1,0 +1,9 @@
+{"from": "점검_기술자", "to": "org_inspect", "relation": "belongs_to"}
+{"from": "점검_기술자", "to": "ap_insp", "relation": "holds"}
+{"from": "mr_jeongja", "to": "c_walkway", "relation": "targets"}
+{"from": "inc_jeongja", "to": "mr_jeongja", "relation": "caused_by"}
+{"from": "inc_jeongja", "to": "def_collapse", "relation": "exhibits"}
+{"from": "def_collapse", "to": "c_walkway", "relation": "manifests_in"}
+{"from": "mr_jeongja", "to": "repair_after_inspection__siteul", "relation": "violates"}
+{"from": "mr_jeongja", "to": "facility_inspection_engineer__siteul", "relation": "violates"}
+{"from": "org_seongnam", "to": "inc_jeongja", "relation": "responsible_for", "properties": {"basis": "관리주체 유지관리 의무 위반(직접 귀속)", "structural": false, "legal_type": "illegal_subcontracting:미적용; serious_accident_corporate_duty:미적용", "via_node": "mr_jeongja", "action_date": "2023-04-05"}}

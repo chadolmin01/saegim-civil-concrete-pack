@@ -1,0 +1,10 @@
+{"id": "org_seongnam", "title": "성남시(관리주체)", "text": "[Organization] 성남시(관리주체)\norg_role: 관리주체; subcontract_tier: 0", "node_type": "Organization"}
+{"id": "org_inspect", "title": "OO안전진단(점검수탁)", "text": "[Organization] OO안전진단(점검수탁)\norg_role: 점검수탁; subcontract_tier: 1", "node_type": "Organization"}
+{"id": "점검_기술자", "title": "김OO(안전점검책임기술자)", "text": "[Person] 김OO(안전점검책임기술자)", "node_type": "Person"}
+{"id": "ap_insp", "title": "ap_insp", "text": "[Appointment] ap_insp\nrole: 안전점검책임기술자; grade: 중급; start_date: 2022-08-01; end_date: 2022-11-30", "node_type": "Appointment"}
+{"id": "mr_jeongja", "title": "점검 후 보수 미이행 + 점검책임기술자 공백 (관리주체 유지관리)", "text": "[Decision] 점검 후 보수 미이행 + 점검책임기술자 공백 (관리주체 유지관리)\nmanager_org_ref: org_seongnam; component_ref: c_walkway; is_facility_grade_1_or_2: True", "node_type": "Decision"}
+{"id": "c_walkway", "title": "c_walkway", "text": "[BuildingComponent] c_walkway", "node_type": "BuildingComponent"}
+{"id": "inc_jeongja", "title": "보도부 캔틸레버 붕괴 (인장철근 부착력 소실, 사망1·부상1)", "text": "[Incident] 보도부 캔틸레버 붕괴 (인장철근 부착력 소실, 사망1·부상1)\nevent_date: 2023-04-05; incident_kind: 중대재해; component_ref: c_walkway; caused_by_refs: ['mr_jeongja']; defects: [{'id': 'def_collapse', 'defect_type': '붕괴', 'mechanism': 'chemical', 'cause_category': 'Maintenance', 'component_ref': 'c_walkway'}]", "node_type": "Incident"}
+{"id": "def_collapse", "title": "def_collapse", "text": "[Defect] def_collapse\ndefect_type: 붕괴; mechanism: chemical; cause_category: Maintenance; component_ref: c_walkway", "node_type": "Defect"}
+{"id": "repair_after_inspection__siteul", "title": "repair_after_inspection__siteul", "text": "[LegalRequirement] repair_after_inspection__siteul", "node_type": "LegalRequirement"}
+{"id": "facility_inspection_engineer__siteul", "title": "facility_inspection_engineer__siteul", "text": "[LegalRequirement] facility_inspection_engineer__siteul", "node_type": "LegalRequirement"}
